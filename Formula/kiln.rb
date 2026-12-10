@@ -1,25 +1,25 @@
 class Kiln < Formula
   desc "Every coding agent you're signed in to, in one terminal"
   homepage "https://github.com/ratnam1510/kiln"
-  version "0.1.3"
+  version "0.1.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ratnam1510/kiln/releases/download/v0.1.3/kiln-aarch64-apple-darwin.tar.xz"
-      sha256 "e41e0b91d4d188eb94a034009b9597d2a6c1f3ab4a0e0c200099ac6af73644c3"
+      url "https://github.com/ratnam1510/kiln/releases/download/v0.1.4/kiln-aarch64-apple-darwin.tar.xz"
+      sha256 "a7ed891b7c0421739d829fd72a3af4b7293cbce0ebd7c982009920c37e0c97a1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ratnam1510/kiln/releases/download/v0.1.3/kiln-x86_64-apple-darwin.tar.xz"
-      sha256 "7322bcaf3622c1b1c3aadeaea33cab838ee3e934403d77a161fc06481bb51b65"
+      url "https://github.com/ratnam1510/kiln/releases/download/v0.1.4/kiln-x86_64-apple-darwin.tar.xz"
+      sha256 "6e0e187eb5423d3c8fedee1bdf1010dc888d24dc867915ddf637f9a370aa32d5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ratnam1510/kiln/releases/download/v0.1.3/kiln-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "47173430f2f46ac6c645c9071869859b3a9262e763b4450fb9d9b153db4d87bd"
+      url "https://github.com/ratnam1510/kiln/releases/download/v0.1.4/kiln-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d5c44f436fcad57ca2aa5436ece98d978b4d5ea20a524fd260324358fff513c4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ratnam1510/kiln/releases/download/v0.1.3/kiln-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a6ad445b16d980d393335569580e2d0e7eb1300d145aded6099332dea6ef1d0e"
+      url "https://github.com/ratnam1510/kiln/releases/download/v0.1.4/kiln-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "52ec16c5e6a7851431aa8f6ae22fe9cfb081d87a2ce54e4a082bd2bcaf400234"
     end
   end
   license "MIT"
